@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+  <!--Head y Bootstrap-->
+<head>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  
+  <title>Sitio Bootstrap</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Iconos Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+  <header style="background: url('imagenes/SnoopyLentes.jpg') center/cover no-repeat;" 
+  class="text-white text-center p-4">
+  <h1>--- A N N  P A N I A G U A ---</h1>
+</header>
+
+  
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ 
+<section class="container my-5">
+  <div class="row text-center">
+
+    <div class="col-md-4">
+      <a href="#whoiam" class="text-decoration-none text-dark">
+        <img src="imagenes/gatito.jpeg"  width="90" height="90" class="mb-3">
+        <h3>Quien soy?</h3>
+      </a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="#soyuna" class="text-decoration-none text-dark">
+        <img src="imagenes/gatito.jpeg" alt="Soy una..." width="90" height="90" class="mb-3">
+        <h3>Sooooy...</h3>
+      </a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="#misfavs" class="text-decoration-none text-dark">
+        <img src="imagenes/SnoopyGrito.jpg" alt="Mis favs" width="90" height="90" class="mb-3">
+        <h3>Mis cosas favoritas</h3>
+      </a>
+    </div>
+  </div>
+</section>
+  
+  
+<header style="background: url('../imagenes/BANNER2.jpg') center/cover no-repeat;" 
+  class="text-white text-center p-4">
+</header>
+  
+<section id="whoiam" class="container my-5">
+  <div class="row align-items-center">
+
+    <!-- columna de la imagen -->
+    <div class="col-md-6 order-md-1 order-2 text-center">
+      <img src="imagenes/latinmafia.jpg" alt="Imagen descriptiva" 
+           class="img-fluid rounded shadow whoiam-img">
+    </div>
+
+    <!-- Columna derecha: texto -->
+    <div class="col-md-6 order-md-2 order-1 whoiam-text">
+      <h2>
+        ¿Quien soy?
+        <img src="imagenes/gatito.jpeg" alt="¿Quien soy?" width="90" height="90" class="mb-3">
+      </h2>
+
+      <p>Mi nombre es Gabriela de los Angeles Paniagua Sanchez, aunque prefiero que me digan Ann o Paniagua, tengo 19 años y mi cumpleaños es el 2 de agosto de 2006  
+      Soy estudiante de la UTL</p>
+
+      <p>Soy una persona demasiado amorosa y amistosa con las personas que mas me importan o quiero demasiado, me encanta ser 
+        tan sociable al nivel de que con cualquier persona puedo entablar una conversacion y comenzar una amistad demasiado facil.
+        En cuanto a las cosas que mas me gustan, amo las canciones de Latin Mafia, las peliculas de Tim Burton, los libros de Stephen King
+        y lo mas importante, amooo demasiado a Snoopy :D
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- aqui separan las secciones -->
+<header style="background: url('../imagenes/BANNER2.jpg') center/cover no-repeat;" 
+  class="text-white text-center p-4">
+</header>
+
+<section id="soyuna" class="container my-5">
+  <h2>Soy quien quiero ser :D <img src="imagenes/SnoopyBailando.jpg"  width="95" height="95" class="mb-3"></h2>
+   <p>
+            Estoy en una parte de mi vida donde me siento demasiado feliz con todas las cosas que eh logrado hasta 
+            el dia de hoy, tengo muy en cuenta que me faltan demasiadas metas por cumplir, pero hasta este momento
+            me siento bein con todo lo que ah pasado en mi vida y el camino que estoy escogiendo
+        </p>
+
+        <!-- carrusel  -->
+<div id="carouselExample" class="carousel slide my-5" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+  </div>
+
+  <!--imagenes del carrusel -->
+  <div class="carousel-inner rounded shadow">
+    <div class="carousel-item active">
+      <img src="imagenes/gatito.jpeg" class="d-block w-100" alt="Primera imagen">
+    </div>
+    <div class="carousel-item">
+      <img src="imagenes/snoopyjalowin.jpg" class="d-block w-100" alt="Segunda imagen">
+    </div>
+    <div class="carousel-item">
+      <img src="imagenes/latinmafiaIcon.jpg" class="d-block w-100" alt="Tercera imagen">
+    </div>
+  </div>
+
+  <!-- botones del carrusel -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+</section>
+
+<!-- separa secciones -->
+<header style="background: url('../imagenes/BANNER2.jpg') center/cover no-repeat;" 
+  class="text-white text-center p-4">
+</header>
+
+<section id="favoritos" class="container my-5">
+ <h2>Favoritos<img src="imagenes/SnoopyCorazon.jpg"  width="100" height="100" class="mb-3"></h2>
+        <div class="galeria">
+
+            <!-- cosas favoritas -->
+           <div class="d-flex align-items-start gap-3 my-4 artista-card">
+    
+    <div class="flex-shrink-0">
+        <img src="imagenes/latinmafiaIcon.jpg" alt="fav1" width="290" height="160" class="rounded">
+    </div>
+
+    <div class="flex-grow-1">
+        <h2>Latin Mafia</h2>
+        <p>Mis canciones favoritas de ellos son: <a href="https://open.spotify.com/intl-es/track/1dyA1Re4QEQQWGDDT7h9TK?si=87ccf385e642417a" target="_blank">Flores</a> 
+        y <a href="https://open.spotify.com/intl-es/track/4Z6pPinNzkGtbgAlE88263?si=f0ea1115ce024184" target="_blank">Siento que merezco mas</a></p>
+    </div>
+    
+</div>
+    <div class="d-flex align-items-start gap-3 my-4 artista-card">
+    
+        <div class="flex-shrink-0">
+            <img src="imagenes/SnoopyGrito.jpg" alt="fav2" width="150" height="150" class="rounded">
+        </div>
+
+        <div class="flex-grow-1">
+            <h2>Snoopy</h2>
+            <p>Simplemente amo a Snoopy por todas sus imagenes de edits mezclados con canciones o albumns de artistas que amo tambien
+        </div>
+    
+    </div>
+
+    
+</div>
+</section>
+
+  <!-- footer -->
+  <footer class="bg-black text-white text-center p-3">
+    <p>&copy; PAGINITA DE ANN</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

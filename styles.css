@@ -1,0 +1,94 @@
+body {
+  background-color: rgb(107, 89, 29);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+header h1 {
+  color: rgb(29, 27, 23);
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+
+section h2 {
+  color: #000000; 
+  margin-bottom: 15px;
+}
+#carouselExample {
+  max-width: 700px; 
+  margin: 0 auto;     
+  border-radius: 15px;
+  overflow: hidden;  
+}
+
+.carousel-inner img {
+  height: 400px;     
+  object-fit: cover; 
+}
+
+
+
+img {
+  border: 3px solid #ddd;
+}
+
+
+footer {
+  font-size: 0.9rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+#whoiam {
+    padding: 0 40px;
+}
+
+  
+.whoiam-img {
+    max-width: 75%;
+    height: auto;
+    border-radius: 20px;
+    margin: 20px auto;
+}
+
+
+.whoiam-text {
+    padding: 10px 20px;
+}
+
+
+@media (max-width: 767.98px) {
+#whoiam {
+    padding: 0 20px;
+}
+
+.whoiam-img {
+    max-width: 85%;
+}
+
+.whoiam-text {
+    text-align: center;
+ }
+  }
+
+.banner-separador {
+    margin: 0;
+    padding: 0; 
+    width: 100%;
+    text-align: center;
+}
+
+.banner-separador img {
+    height: 500px; 
+    width: 100%; 
+    object-fit: cover; 
+}
